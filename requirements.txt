@@ -3,3 +3,6 @@ pandas
 yfinance
 pdfplumber
 plotly
+pandas
+pdfplumber
+yfinance
