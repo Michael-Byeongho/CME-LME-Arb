@@ -1,8 +1,5 @@
-streamlit
-pandas
-yfinance
-pdfplumber
-plotly
-pandas
-pdfplumber
-yfinance
+streamlit>=1.51,<2
+pandas>=2.2,<3
+pdfplumber>=0.11,<1
+plotly>=6,<7
+yfinance>=0.2.66,<2
